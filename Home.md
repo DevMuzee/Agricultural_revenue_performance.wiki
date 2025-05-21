@@ -8,4 +8,10 @@ Welcome to the documentation for the Agricultural Sales Dashboard project. This 
 - Compare actual vs. potential revenue
 - Identify high-performing products and categories
 
-Use the navigation links to explore more.
+📚 **Pages:**
+- [Dataset Overview](./Dataset-Overview)
+- [KPIs Explained](./KPIs-Explained)
+- [Data Cleaning & Calculations](./Data-Cleaning-and-Calculations)
+- [Insights & Recommendations](./Insights-and-Recommendations)
+- [Dashboard Preview](./Dashboard-Preview)
+- [Changelog](./Changelog)
